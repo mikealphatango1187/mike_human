@@ -8,7 +8,7 @@ Skill yapılabilir ve ilk sürümü bu depoda çalışır durumda. İstediğiniz
 
 ## Kaynakta ne var
 
-"Wikipedia:Signs of AI writing" sayfasının 21 Aralık 2026 sürümünü ve iki alt sayfasını (Style, Markup) baştan sona okudum. 92 başlık çıktı. Birbirinin parçası olanları birleştirince 65 kural oldu, K01-K65 diye numaraladım. Yedi tanesi yalnız Vikipedi'ye yazarken işe yarıyor (kategori, şablon, taslak başvurusu gibi). "Hepsi olsun" dediğiniz için onları da tuttum ve listede işaretledim.
+"Wikipedia:Signs of AI writing" sayfasının 21 Aralık 2026 sürümünü ve iki alt sayfasını (Style, Markup) baştan sona okudum. 94 başlık çıktı. Birbirinin parçası olanları birleştirince 65 kural oldu, K01-K65 diye numaraladım. Sayfadaki 21 "Words to watch" listesi ilgili kuralın altında kısaltılmadan duruyor. Yedi tanesi yalnız Vikipedi'ye yazarken işe yarıyor (kategori, şablon, taslak başvurusu gibi). "Hepsi olsun" dediğiniz için onları da tuttum ve listede işaretledim.
 
 Sayfada planı etkileyen dört nokta vardı:
 
@@ -70,7 +70,7 @@ Tanıtım yazısında skill'siz sonuç kalın mini başlıklı liste ve "köşes
 
 ## Ad ve kurulum
 
-`mike_human` adı Claude Code'da çalışıyor, `/mike_human` ile çağırdım. Skill paketleme aracı ise adda alt çizgi kabul etmiyor. claude.ai'a yüklenecek paketin adını bu yüzden `mike-human` yaptım, içeriği aynı.
+`mike_human` adı Claude Code'da çalışıyor, `/mike_human` ile çağırdım. Teslim edilen paket de bu adı taşıyor. Skill paketleme aracının ad denetimi alt çizgiyi kabul etmiyor, claude.ai'ın yüklemeyi kabul edip etmeyeceğini buradan deneyemedim. Reddederse aynı içeriğin `mike-human` adlı kopyası kullanılabilir.
 
 ## İş planı
 

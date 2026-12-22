@@ -1,4 +1,5 @@
 """python3 -m unittest discover -s tests"""
+import json
 import re
 import subprocess
 import sys
@@ -137,6 +138,12 @@ class Skill(unittest.TestCase):
         for b in (KOK / "tests/wikipedia_basliklar.txt").read_text("utf-8").splitlines():
             if b and not b.startswith("#"):
                 self.assertIn(f"`{b}`", kurallar)
+
+    def test_wikipedia_soz_listeleri_eksiksiz(self):
+        kurallar = (SKILL / "references/kurallar.md").read_text("utf-8")
+        for k in json.loads((KOK / "tests/wikipedia_sozler.json").read_text("utf-8")):
+            kayit = re.search(rf"### {k['kural']}\..*?(?=\n### |\n## |\Z)", kurallar, re.S).group()
+            self.assertIn(k["sozler"], kayit)
 
     def test_skill_md_her_kurali_icerir(self):
         ayrinti = re.findall(r"^### (K\d\d)\.", (SKILL / "references/kurallar.md").read_text("utf-8"), re.M)

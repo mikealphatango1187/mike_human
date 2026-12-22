@@ -1,0 +1,107 @@
+[
+ {
+  "kural": "K01",
+  "baslik": "Undue emphasis on significance, legacy, and broader trends",
+  "sozler": "stands/serves as, is a testament/reminder, a crucial/pivotal/vital/significant/key role/moment, underscores/highlights its importance/significance, reflects broader, symbolizing its ongoing/enduring/lasting, contributing to the, setting the stage for, marking/shaping the, represents/marks a shift, key turning point, evolving landscape, focal point, indelible mark, deeply rooted, forms part of the wider, distinction [matters/is important] because"
+ },
+ {
+  "kural": "K02",
+  "baslik": "Claims that a topic has influenced discussions about related topics",
+  "sozler": "has/have shaped conversations/discussions/debate about"
+ },
+ {
+  "kural": "K03",
+  "baslik": "Undue emphasis on notability, attribution, and media coverage",
+  "sozler": "independent coverage, local/regional/national/[country name] media outlets, music/business/tech outlets, trade publications, cited/featured/profiled in"
+ },
+ {
+  "kural": "K04",
+  "baslik": "Undue emphasis on identification by primary or tertiary sources",
+  "sozler": "Databases/records/listings/filings/materials identify/list/describe [article subject] as..., was identified by [source] as [fact]..., is listed in, their professional profile lists"
+ },
+ {
+  "kural": "K05",
+  "baslik": "Undue emphasis on online presence",
+  "sozler": "maintains an active / a strong digital presence, social media presence"
+ },
+ {
+  "kural": "K06",
+  "baslik": "Superficial analyses",
+  "sozler": "highlighting/underscoring/emphasizing..., ensuring..., reflecting/symbolizing..., contributing to..., cultivating/fostering..., encompassing..., enhancing..., valuable insights, align/resonate with"
+ },
+ {
+  "kural": "K07",
+  "baslik": "Vague expression of connection or association",
+  "sozler": "in connection with/to..., connected with/to, in association with..., associated with"
+ },
+ {
+  "kural": "K08",
+  "baslik": "Vague attributions and overgeneralization of opinions",
+  "sozler": "Industry reports, Observers have cited, Experts argue, Some critics argue, several sources/publications (when only few sources are cited), such as (before exhaustive word lists)"
+ },
+ {
+  "kural": "K09",
+  "baslik": "Outline-like conclusions about challenges and future prospects",
+  "sozler": "Despite its... faces several challenges..., Despite these challenges, Challenges and Legacy, Future Outlook"
+ },
+ {
+  "kural": "K11",
+  "baslik": "High density of \"AI vocabulary\" words",
+  "sozler": "Additionally (especially beginning a sentence), align with, boasts (meaning \"has\"), bolstered, crucial, deep dive, delve, emphasizing, enduring, enhance, fostering, garner, highlight (as a verb), interplay, intricate/intricacies, landscape (as an abstract noun), meticulous/meticulously, pivotal, robust, showcase, tapestry (as an abstract noun), testament, underscore (as a verb), valuable, vibrant"
+ },
+ {
+  "kural": "K12",
+  "baslik": "Avoidance of basic copulatives (\"is\"/\"are\" phrases)",
+  "sozler": "serves as/stands as/marks/functions as/operates as/represents [a], boasts/features/maintains/offers [a], refers to"
+ },
+ {
+  "kural": "K25",
+  "baslik": "Collaborative communication",
+  "sozler": "a Wikipedia-style article, I hope this helps, Of course!, Certainly!, You're absolutely right!, Would you like..., is there anything else, let me know, more detailed breakdown, here is a"
+ },
+ {
+  "kural": "K26",
+  "baslik": "Hedging disclaimers about source availability and recommended usage",
+  "sozler": "[claim] should be [treated/presented] as... rather than..., based on available information,...does not [by itself] establish that..., While specific details are limited/scarce..., not widely available/documented/disclosed,...in the provided/available sources / search results"
+ },
+ {
+  "kural": "K28",
+  "baslik": "Editing instructions/annotations in HTML comments",
+  "sozler": "[Add/Check/Verify/Confirm]... ...before [publishing/publication/submitting], Editor/drafting/submission note,...after the draft is accepted,...once confirmed/available, source audit"
+ },
+ {
+  "kural": "K43",
+  "baslik": "Canned assurance of adherence to Wikipedia policies and guidelines",
+  "sozler": "ensured that... adheres to, refined, enhanced, enriched, streamlined, improved, in compliance/complies with, Wikipedia [guidelines/style/standards], revised, verifiability, neutrality, neutral tone, encyclopedic tone, clarity, flow"
+ },
+ {
+  "kural": "K44",
+  "baslik": "Specific mentions of \"preserved\" or \"retained\" information, \"avoided\" mistakes, and other procedural statements",
+  "sozler": "preserved/preserving, retained/retaining, avoided/avoiding, ensured/ensuring, aimed/aiming to"
+ },
+ {
+  "kural": "K45",
+  "baslik": "Overemphasis on presence/reliability of citations",
+  "sozler": "with sourced [information/content/infobox/details], added verified [information/content/etc], with [independent/reliable/secondary/third-party/peer-reviewed] sources"
+ },
+ {
+  "kural": "K55",
+  "baslik": "Promotional and advertisement-like language (2023-2025)",
+  "sozler": "boasts a, vibrant, rich, profound, enhancing, showcasing, exemplifies, commitment to, natural beauty, nestled, in the heart of, groundbreaking, renowned, featuring, diverse array"
+ },
+ {
+  "kural": "K56",
+  "baslik": "Statements about knowledge cutoffs (2022-2023)",
+  "sozler": "Up to my last training update, as of my last knowledge update"
+ },
+ {
+  "kural": "K57",
+  "baslik": "Section summaries",
+  "sozler": "In summary, In conclusion, Overall"
+ },
+ {
+  "kural": "K58",
+  "baslik": "Prompt refusal",
+  "sozler": "as an AI language model, as a large language model, I cannot offer medical advice, but I can..., I'm sorry"
+ }
+]

@@ -39,6 +39,8 @@ Incorrect or unconventional use of references
 utm_source=
 Named references declared in references section but unused in article body
 Comment-specific indicators
+Edit summaries
+General examples
 Canned assurance of adherence to Wikipedia policies and guidelines
 Specific mentions of "preserved" or "retained" information, "avoided" mistakes, and other procedural statements
 Overemphasis on presence/reliability of citations
