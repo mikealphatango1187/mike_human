@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tr-duyuru-yazma
+expected_outcome: |
+  Verilen bilgilerle, kalıpsız ve uydurma ayrıntısız bir tanıtım yazısı.

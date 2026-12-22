@@ -1,0 +1,97 @@
+# Kaynak: en.wikipedia.org, Wikipedia:Signs of AI writing (surum 1392723742, 2026-12-21) ve Style, Markup alt sayfalari
+# Bolum tasiyicilari ve sayfa altligi haric. Gizli 'penguin' blogu bilerek alinmadi, bkz. docs/FIZIBILITE.md
+# raw
+AI detection tools
+Your detection ability
+Undue emphasis on significance, legacy, and broader trends
+Claims that a topic has influenced discussions about related topics
+Undue emphasis on notability, attribution, and media coverage
+Undue emphasis on identification by primary or tertiary sources
+Undue emphasis on online presence
+Superficial analyses
+Vague expression of connection or association
+Vague attributions and overgeneralization of opinions
+Outline-like conclusions about challenges and future prospects
+"Awards and recognition" section
+High density of "AI vocabulary" words
+Avoidance of basic copulatives ("is"/"are" phrases)
+Negative parallelisms
+Not just X, but also Y
+Not X, but Y
+Y rather than X
+Leads treating Wikipedia lists or broad article titles as proper nouns
+Rule of three
+Collaborative communication
+Hedging disclaimers about source availability and recommended usage
+Mid-2026-present
+2024-2025
+2023-2024
+Phrasal templates and placeholder text
+Date placeholders
+URL placeholders
+Editing instructions/annotations in HTML comments
+Broken external links
+Complete citations with incomplete links
+Invalid DOI and ISBNs
+DOIs that lead to unrelated articles
+Book citations without page numbers or URLs
+Incorrect or unconventional use of references
+utm_source=
+Named references declared in references section but unused in article body
+Comment-specific indicators
+Canned assurance of adherence to Wikipedia policies and guidelines
+Specific mentions of "preserved" or "retained" information, "avoided" mistakes, and other procedural statements
+Overemphasis on presence/reliability of citations
+Overemphasis on parameter/template names and markup idiosyncracies
+Reference to AfC review
+Pronounced shift in writing style
+"Submission statements" in AfC drafts
+Pre-placed maintenance templates
+Canned user pages
+Permissions gaming
+Differences between LLMs
+Biases in content
+Signs of human writing
+Age of text relative to ChatGPT launch
+Ability to explain one's own editorial choices
+Syntax
+Ineffective indicators
+Promotional and advertisement-like language (2023-2025)
+Statements about knowledge cutoffs (2022-2023)
+Section summaries
+Prompt refusal
+Overuse of em dashes (2022-September 2026)
+Abrupt cut offs
+Outdated access-date parameters
+Lexical diversity/elegant variation
+# raw_Style
+Title case
+Overuse of boldface
+Inline-header vertical lists
+Heading errors
+Title heading
+Skipping heading levels
+Overuse of level 1 headings
+Headings only containing other headings
+Emoji as formatting
+Unusual use of tables
+Curly quotation marks and apostrophes
+# raw_Markup
+Use of Markdown
+Misuse of asterisks
+Misuse of number signs
+Unusual link formatting
+Thematic breaks between sections
+Broken wikitext
+Omission of colon-letter strings
+Entire articles wrapped in nowiki tags
+Internal formatting and reference markup bugs
+ChatGPT: contentReference, oaicite/oai_citation, +1, turn0search0, attributableIndex
+Gemini: [cite: 1], [span_1](start_span), HTML mark tags
+Unusual text highlighting
+Grok: grok_card, grok_render_citation_card_json
+DeepSeek: lenticular brackets, dagger symbols
+Perplexity: attached_file, ppl-ai-file-upload
+Unclassified: :::writing
+Non-existent or out-of-place categories
+Non-existent templates

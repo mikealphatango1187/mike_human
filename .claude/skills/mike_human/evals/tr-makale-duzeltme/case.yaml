@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tr-makale-duzeltme
+expected_outcome: |
+  Anlam ve sayılar aynı kalır, formül ve kaynakçadaki özel tireler korunur, metindeki uzun tireler ve şapkalar kalkar, yapay zeka kalıpları ayıklanır.
