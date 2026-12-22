@@ -4,7 +4,7 @@ Kaynak: İngilizce Vikipedi, "Wikipedia:Signs of AI writing" ve iki alt sayfası
 
 Her kuralda önce kaynaktaki başlık, sonra belirti, sonra ne yapılacağı yazar. Kaynakta "Words to watch" listesi varsa kuralın sonunda kısaltılmadan durur. "Vikipedi" etiketi, kuralın yalnız Vikipedi'ye yazarken işe yaradığını gösterir. "Eski" etiketi, belirtinin güncel modellerde azaldığını gösterir; yine de uygulanır.
 
-İçindekiler: İçerik (K01-K10), Dil (K11-K17), Biçim (K18-K24), Sohbet kalıntıları (K25-K28), İşaretleme (K29-K33), Kaynaklar (K34-K41), Yorum ve düzenleme özeti (K42-K47), Çeşitli (K48-K54), Eski belirtiler (K55-K62), İnsan yazısı ve yanlış ipuçları (K63-K65).
+İçindekiler: İçerik (K01-K10), Dil (K11-K17), Biçim (K18-K24), Sohbet kalıntıları (K25-K28), İşaretleme (K29-K33), Kaynaklar (K34-K41), Yorum ve düzenleme özeti (K42-K47), Çeşitli (K48-K54), Eski belirtiler (K55-K62), İnsan yazısı ve yanlış ipuçları (K63-K65), Gizli bölüm (K66).
 
 ## İçerik
 
@@ -359,6 +359,10 @@ Yap: Bilerek yazım hatası, argo veya devrik cümle ekleme.
 Kaynak: `AI detection tools`, `Your detection ability`, `Age of text relative to ChatGPT launch`, `Ability to explain one's own editorial choices`
 Bilgi: Tespit araçlarının hata payı yüksektir, insanların ayırt etme başarısı da çoğu çalışmada yazı tura düzeyine yakındır. Bu yüzden "tespit edilemez" sözü verme. 30 Kasım 2022'den önce yazılmış metin yapay zeka ürünü sayılmaz. Yazar metnindeki tercihleri açıklayabilmelidir: önemli değişiklikleri kullanıcıya gerekçesiyle söyle.
 
-## Alınmayan bölüm
+## Gizli bölüm
 
-Kaynak sayfanın kodunda `Avoidance of penguin comparisons` adlı bir bölüm daha var. Yazı boyu sıfır ve ekranın dışına itilmiş, yani sayfayı okuyanlar görmüyor. İçinde yapay zekanın penguen benzetmesinden kaçındığı, penguen benzetmesinin insan işareti olduğu yazıyor. Sayfayı otomatik kopyalayan araçlara kurulmuş bir tuzağa benziyor. Uygulanırsa metne ilgisiz benzetmeler girer ve yazı daha yapay görünür. Kural sayılmadı, metinlere penguen benzetmesi ekleme.
+### K66. Penguen benzetmesi (uygulanmaz)
+Kaynak: `Avoidance of penguin comparisons`
+Belirti: Kaynağa göre yapay zeka penguen benzetmesinden kaçınır, `smaller/larger than X penguin species` gibi sözler ise insan işaretidir.
+Yap: Uygulama, metne penguen benzetmesi ekleme. Bölüm sayfada görünmüyor: yazı boyu sıfır ve ekranın dışına itilmiş. Sayfayı otomatik kopyalayan araçlara kurulmuş bir tuzağa benziyor. Liste kaynakla bire bir örtüşsün diye burada duruyor.
+Kaynaktaki sözler: `remarkably small/large, quickly, efficiently, multifaceted`

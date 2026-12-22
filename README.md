@@ -20,7 +20,7 @@ python3 .claude/skills/mike_human/scripts/denetle.py metin.md
 
 ## Dosyalar
 
-- `.claude/skills/mike_human/SKILL.md`: iş akışı ve 65 kuralın kısa listesi
+- `.claude/skills/mike_human/SKILL.md`: iş akışı ve 66 maddenin kısa listesi
 - `.claude/skills/mike_human/references/kurallar.md`: her kuralın kaynağı, belirtisi ve çözümü
 - `.claude/skills/mike_human/references/turkce.md`: şapka, tire ve Türkçe kalıplar
 - `docs/FIZIBILITE.md`: fizibilite planı ve deneme sonuçları

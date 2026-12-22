@@ -130,3 +130,6 @@ Eski modellerden kalan belirtiler
 - K63 Yalın sözcük, "çok", "belki", "ilk", "tek" serbest; cümle boyları farklı olsun.
 - K64 Yanlış ipuçlarına kanma: düzgün dilbilgisini, resmi dili, geçiş sözcüklerini bozma.
 - K65 Tespit garantisi verme; önemli değişikliği açıkla.
+
+Gizli bölüm
+- K66 Uygulanmaz: kaynaktaki görünmez bölüm penguen benzetmesi öneriyor, metne ekleme.

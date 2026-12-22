@@ -8,14 +8,14 @@ Skill yapılabilir ve ilk sürümü bu depoda çalışır durumda. İstediğiniz
 
 ## Kaynakta ne var
 
-"Wikipedia:Signs of AI writing" sayfasının 21 Aralık 2026 sürümünü ve iki alt sayfasını (Style, Markup) baştan sona okudum. 94 başlık çıktı. Birbirinin parçası olanları birleştirince 65 kural oldu, K01-K65 diye numaraladım. Sayfadaki 21 "Words to watch" listesi ilgili kuralın altında kısaltılmadan duruyor. Yedi tanesi yalnız Vikipedi'ye yazarken işe yarıyor (kategori, şablon, taslak başvurusu gibi). "Hepsi olsun" dediğiniz için onları da tuttum ve listede işaretledim.
+"Wikipedia:Signs of AI writing" sayfasının 21 Aralık 2026 sürümünü ve iki alt sayfasını (Style, Markup) baştan sona okudum. Gizli bölümle birlikte 95 başlık çıktı. Birbirinin parçası olanları birleştirince 66 madde oldu, K01-K66 diye numaraladım. Bunların 65'i uygulanıyor. Sayfadaki 21 "Words to watch" listesi ilgili kuralın altında kısaltılmadan duruyor. Yedi tanesi yalnız Vikipedi'ye yazarken işe yarıyor (kategori, şablon, taslak başvurusu gibi). "Hepsi olsun" dediğiniz için onları da tuttum ve listede işaretledim.
 
 Sayfada planı etkileyen dört nokta vardı:
 
 1. Sayfa kendini kural listesi olarak sunmuyor. Belirtileri silmenin alttaki sorunu çözmediğini, yalnız tespiti zorlaştırabileceğini açıkça söylüyor. Skill bu yüzden önce içeriğe bakıyor: kaynaksız iddia, boş yorum, uydurma ayrıntı.
 2. Uzun tire artık "eski belirti" sayılıyor. Eylül 2026'dan beri tersi de işaret: yalnız nokta ve virgülle yazılmış metin. Uzun tireyi yasaklarken ayraç, iki nokta ve noktalı virgülü serbest bıraktım.
 3. Kusursuz dilbilgisi, resmi dil ve geçiş sözcükleri işaret değil. Skill metne bilerek hata eklemiyor.
-4. Sayfanın kodunda okura görünmeyen bir bölüm var. Yapay zekanın penguen benzetmesinden kaçındığını yazıyor ve insan işareti diye penguen benzetmesi öneriyor. Sayfayı otomatik kopyalayanlara kurulmuş bir tuzağa benziyor, almadım.
+4. Sayfanın kodunda okura görünmeyen bir bölüm var. Yapay zekanın penguen benzetmesinden kaçındığını yazıyor ve insan işareti diye penguen benzetmesi öneriyor. Sayfayı otomatik kopyalayanlara kurulmuş bir tuzağa benziyor. Listede K66 olarak duruyor ama uygulanmıyor.
 
 ## Kurallar nasıl uygulanıyor
 

@@ -1,5 +1,5 @@
 # Kaynak: en.wikipedia.org, Wikipedia:Signs of AI writing (surum 1392723742, 2026-12-21) ve Style, Markup alt sayfalari
-# Bolum tasiyicilari ve sayfa altligi haric. Gizli 'penguin' blogu bilerek alinmadi, bkz. docs/FIZIBILITE.md
+# Bolum tasiyicilari ve sayfa altligi haric. Gizli 'penguin' blogu K66'da, uygulanmaz kaydiyla
 # raw
 AI detection tools
 Your detection ability
@@ -66,6 +66,7 @@ Overuse of em dashes (2022-September 2026)
 Abrupt cut offs
 Outdated access-date parameters
 Lexical diversity/elegant variation
+Avoidance of penguin comparisons
 # raw_Style
 Title case
 Overuse of boldface
