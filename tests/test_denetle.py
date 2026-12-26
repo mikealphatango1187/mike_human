@@ -1,5 +1,6 @@
 """python3 -m unittest discover -s tests"""
 import json
+import os
 import re
 import subprocess
 import sys
@@ -155,6 +156,29 @@ class Skill(unittest.TestCase):
         for f in [*SKILL.glob("*.md"), *SKILL.glob("references/*.md"), KOK / "docs/FIZIBILITE.md", KOK / "README.md"]:
             h = d.denetle(f.read_text("utf-8"), "tr")["hata"]
             self.assertEqual(h, [], f.name)
+
+
+class WindowsKonsolu(unittest.TestCase):
+    """Çıktı, konsolun karakter seti (Türkçe Windows'ta cp1254) ne olursa olsun UTF-8 olmalı."""
+
+    def calistir(self, metin, *secenek):
+        return subprocess.run([sys.executable, str(SKILL / "scripts/denetle.py"), *secenek, "-"],
+                              input=metin.encode("utf-8"), capture_output=True,
+                              env={**os.environ, "PYTHONIOENCODING": "cp1254", "PYTHONUTF8": "0"})
+
+    def test_rapor_cokmez(self):
+        r = self.calistir(f"Değer {EKSI}5 oldu \u2011 kâğıt.\n")
+        self.assertNotIn(b"Traceback", r.stderr)
+        self.assertIn("U+2011", r.stdout.decode("utf-8"))
+        self.assertIn("UYARI", r.stdout.decode("utf-8"))
+
+    def test_duzelt_utf8_yazar(self):
+        r = self.calistir("Kâğıt ığüşöç \u2192 tamam.\n", "--duzelt")
+        self.assertEqual((r.returncode, r.stdout.decode("utf-8")), (0, "Kağıt ığüşöç \u2192 tamam.\n"))
+
+    def test_duzelt_satir_sonunu_korur(self):
+        r = self.calistir("Bir satır.\r\nİki satır.\r\n", "--duzelt")
+        self.assertEqual(r.stdout.decode("utf-8"), "Bir satır.\r\nİki satır.\r\n")
 
 
 if __name__ == "__main__":

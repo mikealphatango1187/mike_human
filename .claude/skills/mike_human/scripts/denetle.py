@@ -458,6 +458,9 @@ def denetle(metin, dil="auto", koru=frozenset()):
 
 
 def main():
+    # Windows konsolu cp1254 olabilir; çıktı her yerde UTF-8 olsun, satır sonları değişmesin.
+    sys.stdout.reconfigure(encoding="utf-8", newline="")
+    sys.stderr.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description="mike_human metin denetleyicisi")
     p.add_argument("dosya", help="metin dosyası veya standart girdi için -")
     p.add_argument("--dil", choices=["auto", "tr", "en"], default="auto")
