@@ -32,7 +32,7 @@ Kullanıcı bu iki kuralı kendisi istedi; üslup tercihi gerekçesiyle esnetme.
 1. Türü, okuru ve dili belirle. Kullanıcının kendi yazısından örnek varsa sözcük düzeyini, cümle boyunu ve hitabını ondan al (K48). Türkçe metinde `references/turkce.md` dosyasını oku.
 2. Metindeki olguları ayır: kim, ne, ne zaman, kaç. Geriye kalan cümle bilgi taşımıyorsa çıkarılmaya adaydır.
 3. Aşağıdaki listeyle yaz veya düzelt. Bir maddede kararsız kalırsan `references/kurallar.md` içindeki aynı numaralı kaydı aç; belirtiler, sözcük listeleri ve örnekler orada.
-4. Metni dosyaya kaydedip denetle (yol, bu skill klasörüne göredir):
+4. Metni dosyaya kaydedip denetle (yol, bu skill klasörüne göredir; Windows'ta `python3` yerine `python` yaz):
    ```bash
    python3 scripts/denetle.py metin.md
    ```

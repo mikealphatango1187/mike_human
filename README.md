@@ -25,6 +25,8 @@ Claude Code'da `/mike_human` yazıp metni yapıştırın ya da "şunu insanlaşt
 python3 .claude/skills/mike_human/scripts/denetle.py metin.md
 ```
 
+Windows'ta `python3` yerine `python` yazın.
+
 ## Neyi yapmaz
 
 Eksik bilgiyi uydurmaz, size sorar. Metnin yapay zeka tespit araçlarından geçeceğine söz vermez, çünkü o araçlar da yanılıyor. Türkçe kalıp listesi İngilizce kaynaktan uyarlandı; gözden kaçan bir kalıp görürseniz issue açın.
